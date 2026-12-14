@@ -13,6 +13,12 @@ This project provides a web-based system for traffic monitoring and vehicle coun
 
 The application is intended to run in a servlet container like Apache Tomcat and process traffic data for surveillance use cases.
 
+## Architecture
+
+![Real-Time Vehicle Counting System architecture](docs/architecture.png)
+
+Java web app that launches YOLOv3 and MobileNet-SSD vehicle detectors.
+
 ## Project Structure
 
 - `src/` - Java source code for servlet controllers, utilities, login, and file handling
