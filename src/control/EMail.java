@@ -18,8 +18,8 @@ public class EMail {
 		
 	     
 
-		String from= "projectsystem21@gmail.com";
-		String pass = "ujhrlmnhbgbosgyk";
+		String from = System.getenv("MAIL_USERNAME");
+		String pass = System.getenv("MAIL_PASSWORD");
 		String to = email;		
 
 		try {	

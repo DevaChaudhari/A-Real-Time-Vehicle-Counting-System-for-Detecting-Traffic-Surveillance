@@ -38,11 +38,11 @@ public int EmailSending(String To, String Sub, String Msg) {
                     new javax.mail.Authenticator() {
                         @Override
                         protected PasswordAuthentication getPasswordAuthentication() {
-                            return new PasswordAuthentication("wmpt007@gmail.com","swapnil@123");
+                            return new PasswordAuthentication(System.getenv("MAIL_USERNAME"), System.getenv("MAIL_PASSWORD"));
                         }
                     });
         
-            String From = "kumawat.swapnil@gmail.com";
+            String From = System.getenv("MAIL_USERNAME");
                 
     
             Message message = new MimeMessage(session);
@@ -76,7 +76,7 @@ public int EmailSending(String To, String Sub, String Msg) {
         
        
             SendMailSSL s = new SendMailSSL();
-        s.EmailSending("kumawat.swapnil@gmail.com", "Test", "Test");
+        s.EmailSending(System.getenv("MAIL_USERNAME"), "Test", "Test");
        
     }
 }//CLOSE MAIN CLASS

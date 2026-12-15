@@ -53,7 +53,7 @@ public static String retval="";
     }
     
     public static void main(String[] args) {        
-        String response = SMSSender("adugar", "pop@123", "917276070701", "message", "WebSMS", "0");        
+        String response = SMSSender(System.getenv("SMS_USER"), System.getenv("SMS_PASSWORD"), System.getenv("SMS_TEST_NUMBER"), "message", "WebSMS", "0");        
         System.out.println(response);
     }
 }

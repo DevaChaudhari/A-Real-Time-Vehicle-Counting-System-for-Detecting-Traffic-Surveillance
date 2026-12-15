@@ -55,7 +55,7 @@ try
             	//session.setAttribute("userid", rst.getInt("id"));
             	session.setAttribute("user", rst.getString("userid"));
                 String phone = rst.getString("phone");
-            	//CallSMScAPI.SMSSender("adugar", "abc123", "91"+phone,"Thank you for Login into the Duplication Application" , "WebSMS", "0");
+            	//CallSMScAPI.SMSSender(System.getenv("SMS_USER"), System.getenv("SMS_PASSWORD"), "91"+phone,"Thank you for Login into the Duplication Application" , "WebSMS", "0");
                 response.sendRedirect("Upload.jsp");
                 } 
             } 
